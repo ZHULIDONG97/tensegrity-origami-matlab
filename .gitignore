@@ -1,0 +1,17 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+
+# Simulation outputs
+*.mat
+!nodalcoordinate_FoldingMiura.mat
+*.gif
+output/
+results/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
