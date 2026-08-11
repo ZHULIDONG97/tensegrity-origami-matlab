@@ -149,7 +149,7 @@ z=initialState.z;
 
 %% Snap-through model settings
 
-plevel= 1e4; %prestress level
+plevel= 1.30e5; %prestress level
 q=plevel*sum(qunits,1);
 maxstep=0.1; %max step of form-finding
 UniformView = [144,40];
@@ -176,10 +176,9 @@ set(gcf, 'Color', 'w')
 axis off; axis equal; axis tight;
 view(UniformView)
 
-
 tic
 
-stepratio = 1/50;
+stepratio = 1/100;
 delta = 1.2;
 pd = stepratio*delta;
 
