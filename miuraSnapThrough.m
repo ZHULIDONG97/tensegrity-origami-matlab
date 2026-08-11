@@ -149,7 +149,7 @@ z=initialState.z;
 
 %% Snap-through model settings
 
-plevel= 1.30e5; %prestress level
+plevel= 1.3e5; %prestress level
 q=plevel*sum(qunits,1);
 maxstep=0.1; %max step of form-finding
 UniformView = [144,40];
